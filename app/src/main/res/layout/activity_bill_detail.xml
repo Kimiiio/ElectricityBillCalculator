@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill Details"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:gravity="center"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:id="@+id/detailMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month: January"
+            android:textSize="18sp"
+            android:textColor="#222222"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/detailUnits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Units: 250 kWh"
+            android:textSize="18sp"
+            android:textColor="#222222"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/detailTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Charges: RM 60.30"
+            android:textSize="18sp"
+            android:textColor="#222222"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/detailRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate: 5%"
+            android:textSize="18sp"
+            android:textColor="#222222"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/detailFinal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Cost: RM 57.29"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#16803C"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Bill" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Bill"
+            android:backgroundTint="#C62828" />
+
+    </LinearLayout>
+</ScrollView>

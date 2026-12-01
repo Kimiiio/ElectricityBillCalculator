@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Application"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@drawable/profile_photo"
+            android:contentDescription="Student Profile Picture"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student Information"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name: MUHAMMAD HAKIMI BIN IBRAHIM"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2024243204"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: CDCS251 5B - ICT602"
+            android:textSize="16sp"
+            android:textColor="#222222"
+            android:padding="6dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Description"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#17365D" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Calculator is an Android application that helps users calculate their monthly electricity bills based on electricity usage and rebate percentage."
+            android:textSize="15sp"
+            android:textColor="#444444"
+            android:paddingTop="10dp"
+            android:paddingBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use the Application"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#17365D" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select the month.\n\n2. Enter electricity units between 1 and 1000 kWh.\n\n3. Enter rebate percentage between 0% and 5%.\n\n4. Press Calculate Bill to calculate the electricity charges.\n\n5. Press Save Bill to store the bill in the database.\n\n6. Select View Bill History to view saved bills.\n\n7. Select a bill to view its details, edit or delete it."
+            android:textSize="15sp"
+            android:textColor="#444444"
+            android:paddingTop="10dp"
+            android:paddingBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Website"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#17365D" />
+
+        <TextView
+            android:id="@+id/textWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GitHub Repository: Add Your URL"
+            android:textSize="15sp"
+            android:textColor="#1565C0"
+            android:paddingTop="10dp"
+            android:paddingBottom="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Electricity Bill Calculator. All Rights Reserved."
+            android:textSize="13sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:padding="15dp" />
+
+    </LinearLayout>
+
+</ScrollView>
