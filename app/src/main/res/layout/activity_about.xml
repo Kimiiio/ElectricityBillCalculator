@@ -33,42 +33,30 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Student Information"
+            android:text="MUHAMMAD HAKIMI BIN IBRAHIM"
             android:textSize="20sp"
             android:textStyle="bold"
             android:textColor="#17365D"
-            android:layout_marginBottom="12dp" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Full Name: MUHAMMAD HAKIMI BIN IBRAHIM"
-            android:textSize="16sp"
-            android:textColor="#222222"
-            android:padding="6dp" />
+            android:gravity="center"
+            android:layout_marginBottom="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Student ID: 2024243204"
             android:textSize="16sp"
-            android:textColor="#222222"
-            android:padding="6dp" />
+            android:textColor="#333333"
+            android:gravity="center"
+            android:layout_marginBottom="5dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Course: CDCS251 5B - ICT602"
             android:textSize="16sp"
-            android:textColor="#222222"
-            android:padding="6dp" />
-
-        <View
-            android:layout_width="match_parent"
-            android:layout_height="1dp"
-            android:background="#CCCCCC"
-            android:layout_marginTop="15dp"
-            android:layout_marginBottom="15dp" />
+            android:textColor="#333333"
+            android:gravity="center"
+            android:layout_marginBottom="25dp" />
 
         <TextView
             android:layout_width="match_parent"
@@ -76,16 +64,17 @@
             android:text="Application Description"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="#17365D" />
+            android:textColor="#17365D"
+            android:layout_marginBottom="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Electricity Bill Calculator is an Android application that helps users calculate their monthly electricity bills based on electricity usage and rebate percentage."
-            android:textSize="15sp"
-            android:textColor="#444444"
-            android:paddingTop="10dp"
-            android:paddingBottom="15dp" />
+            android:text="Electricity Bill Calculator is an Android application developed to help users calculate their electricity bills based on electricity usage in kWh. Users can calculate their bill, apply a rebate, and save their bill records for future reference."
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="20dp" />
 
         <TextView
             android:layout_width="match_parent"
@@ -93,16 +82,17 @@
             android:text="How to Use the Application"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="#17365D" />
+            android:textColor="#17365D"
+            android:layout_marginBottom="10dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="1. Select the month.\n\n2. Enter electricity units between 1 and 1000 kWh.\n\n3. Enter rebate percentage between 0% and 5%.\n\n4. Press Calculate Bill to calculate the electricity charges.\n\n5. Press Save Bill to store the bill in the database.\n\n6. Select View Bill History to view saved bills.\n\n7. Select a bill to view its details, edit or delete it."
-            android:textSize="15sp"
-            android:textColor="#444444"
-            android:paddingTop="10dp"
-            android:paddingBottom="15dp" />
+            android:text="1. Select the billing month.\n\n2. Enter the electricity usage in kWh.\n\n3. Enter the rebate percentage.\n\n4. Press Calculate to calculate the electricity bill.\n\n5. Press Save to store the bill record.\n\n6. Open Bill History to view, edit or delete saved records."
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="20dp" />
 
         <TextView
             android:layout_width="match_parent"
@@ -110,26 +100,40 @@
             android:text="Application Website"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="#17365D" />
+            android:textColor="#17365D"
+            android:layout_marginBottom="10dp" />
 
         <TextView
             android:id="@+id/textWebsite"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="GitHub Repository: Add Your URL"
-            android:textSize="15sp"
-            android:textColor="#1565C0"
-            android:paddingTop="10dp"
-            android:paddingBottom="15dp" />
+            android:text="GitHub Repository:\nhttps://github.com/Kimiiio/ElectricityBillCalculator"
+            android:textSize="16sp"
+            android:textColor="#2874B2"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="25dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="© 2026 Electricity Bill Calculator. All Rights Reserved."
-            android:textSize="13sp"
-            android:textColor="#777777"
+            android:textSize="14sp"
+            android:textColor="#666666"
             android:gravity="center"
-            android:padding="15dp" />
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btnBackToMain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Main Page"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#17365D"
+            android:layout_marginTop="10dp" />
 
     </LinearLayout>
 

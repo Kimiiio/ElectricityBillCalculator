@@ -1,9 +1,8 @@
 package com.example.electricitybillcalculator;
 
 import android.app.AlertDialog;
-import android.content.ContentValues;
+import android.content.Intent;
 import android.database.Cursor;
-import android.database.sqlite.SQLiteDatabase;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.EditText;
@@ -21,7 +20,7 @@ public class BillDetailActivity extends AppCompatActivity {
     TextView detailMonth, detailUnits;
     TextView detailTotal, detailRebate, detailFinal;
 
-    Button btnEdit, btnDelete;
+    Button btnEdit, btnDelete, btnBackToHistory;
 
     DatabaseHelper databaseHelper;
 
@@ -46,6 +45,7 @@ public class BillDetailActivity extends AppCompatActivity {
 
         btnEdit = findViewById(R.id.btnEdit);
         btnDelete = findViewById(R.id.btnDelete);
+        btnBackToHistory = findViewById(R.id.btnBackToHistory);
 
         databaseHelper = new DatabaseHelper(this);
 
@@ -56,6 +56,10 @@ public class BillDetailActivity extends AppCompatActivity {
         btnEdit.setOnClickListener(v -> editBill());
 
         btnDelete.setOnClickListener(v -> deleteBill());
+
+        btnBackToHistory.setOnClickListener(v -> {
+            finish();
+        });
     }
 
     private void displayBillDetails() {

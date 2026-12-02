@@ -4,6 +4,7 @@ import android.content.Intent;
 import android.database.Cursor;
 import android.os.Bundle;
 import android.widget.ArrayAdapter;
+import android.widget.Button;
 import android.widget.ListView;
 import android.widget.Toast;
 
@@ -15,6 +16,7 @@ import java.util.Locale;
 public class BillHistoryActivity extends AppCompatActivity {
 
     ListView listViewBills;
+    Button btnBackToMain;
     DatabaseHelper databaseHelper;
 
     ArrayList<String> billList;
@@ -26,6 +28,8 @@ public class BillHistoryActivity extends AppCompatActivity {
         setContentView(R.layout.activity_bill_history);
 
         listViewBills = findViewById(R.id.listViewBills);
+        btnBackToMain = findViewById(R.id.btnBackToMain);
+
         databaseHelper = new DatabaseHelper(this);
 
         billList = new ArrayList<>();
@@ -45,6 +49,17 @@ public class BillHistoryActivity extends AppCompatActivity {
             intent.putExtra("BILL_ID", selectedBillId);
 
             startActivity(intent);
+        });
+
+        btnBackToMain.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    BillHistoryActivity.this,
+                    MainActivity.class
+            );
+
+            intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
+            startActivity(intent);
+            finish();
         });
     }
 
